@@ -104,7 +104,7 @@ proc bootFake() =
   sleep(400)                     ## let mummy bind before the first request
   servePort = FakePort
   putEnv("COWORLD_LLM_ENDPOINT", "http://127.0.0.1:" & $FakePort)
-  putEnv("COWORLD_LLM_MODEL", "anthropic/claude-haiku-4.5")
+  putEnv("COWORLD_LLM_MODEL", "anthropic/claude-haiku-5.5")
   delEnv("AWS_ENDPOINT_URL_BEDROCK_RUNTIME")
   delEnv("AWS_BEARER_TOKEN_BEDROCK")
   delEnv("ANTHROPIC_API_KEY")
